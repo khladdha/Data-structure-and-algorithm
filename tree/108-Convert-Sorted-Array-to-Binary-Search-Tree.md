@@ -1,5 +1,5 @@
 
-<img src="tree/images/108-Convert-Sorted-Array-to-Binary-Search-Tree.png" alt="Demo screenshot" width="300" height="500"/>
+<img src="images/108-Convert-Sorted-Array-to-Binary-Search-Tree.png" alt="Demo screenshot" width="300" height="500"/>
 
 ### Highlighted Core Logic
 
